@@ -1,0 +1,31 @@
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  background-color: black;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  padding: 15px 20px;
+  margin: 10px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: 0.3s ease;
+  display: block;
+}
+
+nav a:hover {
+  background-color: #333; 
+}
+
+nav a.active {
+  color: white;
+  background-color: #0077ff;
+}
